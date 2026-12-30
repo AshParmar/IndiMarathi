@@ -1,4 +1,8 @@
-# Marathi Sentiment Analysis: Lexicon + Translation + Balanced Splits
+﻿# Marathi Sentiment Analysis: Lexicon + Translation + Balanced Splits
+
+[![Published — Springer Nature LNNS](https://img.shields.io/badge/Published-Springer_Nature_LNNS-0A66C2?style=for-the-badge)](https://link.springer.com/chapter/10.1007/978-3-032-30008-9_36)
+
+> **Published Paper:** S. Vij, **A. Kumar**, Jatin, and P. Pathak, *"Leveraging Fine-Tuned Transformers and Ensemble Learning for High-Accuracy Marathi Sentiment Classification,"* Springer Nature — Lecture Notes in Networks and Systems (ICICC), DOI: [10.1007/978-3-032-30008-9_36](https://link.springer.com/chapter/10.1007/978-3-032-30008-9_36).
 
 > End-to-end reproducible workflow for Marathi sentiment analysis combining: (1) dataset unification & translation with caching, (2) domain & class balancing, (3) construction of a Marathi SentiWordNet-derived lexicon, and (4) an interpretable lexicon-only baseline ready for extension with transformers / LLMs.
 
@@ -471,3 +475,4 @@ The lexicon and derived scores are experimental; translation and alignment noise
 
 ---
 Feedback, issues, or feature requests are welcome. Contributions to extend the pipeline or add evaluation scripts for transformer baselines are encouraged.
+
